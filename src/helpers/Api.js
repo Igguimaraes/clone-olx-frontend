@@ -4,7 +4,7 @@ import qs from "qs";
 /* =========================
    BASE URL (ENV)
    ========================= */
-const BASEAPI = process.env.REACT_APP_API_URL;
+const BASEAPI = "http://localhost:501";
 
 /* =========================
    Headers com token (opcional)
